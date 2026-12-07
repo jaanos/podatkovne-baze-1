@@ -215,7 +215,6 @@ class Film(Tabela, Entiteta):
                     cur.execute("""
                         INSERT INTO oznaka (kratica) VALUES (:oznaka);
                     """, vrstica)
-                    vrstica["zanr"] = cur.lastrowid
                 cur.execute("""
                     INSERT INTO film (id, naslov, dolzina, leto, ocena,
                                     metascore, glasovi, zasluzek, oznaka, opis)
