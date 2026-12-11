@@ -39,3 +39,7 @@
 .blue {
   color: blue;
 }
+
+.hidden {
+  display: none !important;
+}

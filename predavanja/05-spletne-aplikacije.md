@@ -3,6 +3,8 @@ marp: true
 style: "@import url('style.css')"
 ---
 
+<span class="hidden">{% raw %}</span>
+
 # Protokol HTTP
 
 * Odjemalec (brskalnik) pošlje zahtevek, ki sestoji iz:
@@ -426,3 +428,5 @@ bottle.run(host='127.0.0.1', port=8080, reloader=False, debug=False)
   - Zgoščevalne funkcije? Gesla so zakrita, a lahko vsaj pogostejša gesla razkrijemo s pomočjo [mavričnih tabel](https://en.wikipedia.org/wiki/Rainbow_table).
 * Rešitev: hranimo še naključno vrednost (*sol*), ki jo zgostimo skupaj z geslom.
   - Za delo z gesli so na voljo knjižnice, kot npr. `bcrypt`.
+
+<span class="hidden">{% endraw %}</span>
